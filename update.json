@@ -1,20 +1,18 @@
-
 {
-  "versionName": "3.3.11",
-  "versionCode": 56,
-  "title": "同频相伴",
-  "downloadUrl": "https://github.com/xin53796-lgtm/studyingplan-android/releases/download/v3.3.11/studyplanner.apk",
+  "versionName": "3.4.4",
+  "versionCode": 61,
+  "title": "拾光成卷",
+  "downloadUrl": "https://github.com/xin53796-lgtm/studyingplan-android/releases/download/v3.4.4/studyplanner.apk",
   "browserDownloadUrl": "https://www.pgyer.com/xiaoyuaixuexi",
-  "sha256": "9b7415e662964bc69f5a0a3eb185deb2a3aa89326f386c823a4939b5b61aff21",
-  "intro": "心有微澜，拾光而行。\n本次汇集 V3.2.12 至 V3.3.11 的功能升级与体验优化。",
+  "sha256": "1436adff48d8105e39a968034ad4f3e28a003cbbe4b555e142f4cadd73f981c3",
+  "intro": "让每一份学习收获，都有迹可循。",
   "changelog": [
-    "专注空间：重构专注页面，新增番茄钟、学习队列、专注随记、沉浸模式及白噪音入口，优化动态海洋按钮和小鱼动画。",
-    "成长空间：优化成长页面、学习统计、历史记录与趋势展示，新增六级小鱼成长评级及成长寄语。",
-    "跨应用计时：支持后台持续计时、原生实时通知、锁屏计时卡片及通知栏暂停、继续和结束操作。",
-    "计时同步：统一顶部悬挂柱与专注页面计时，优化返回应用时的状态校准。",
-    "深度省电：新增智能后台休眠，暂停非必要网页任务、动画、物理摆动和3D渲染；优化 WebView、原生轮询、倒计时智能调度及数据同步。",
-    "视觉与交互：统一低饱和奶油色系，优化海洋按钮、计时布局及小猪小鱼图标比例，移除锁屏诊断入口，修复重复计时数字与按钮。"
+    "全新拾光集：每日手札、时光对照、学科档案与寻知，支持日期标记、科目管理、多页笔记及检索。",
+    "专业笔记：富文本、自定义色彩板、高亮、图片裁剪旋转缩放及全屏查看。",
+    "数学公式：可视化结构编辑、LaTeX 批量导入、复杂矩阵排版、长按编辑及透明公式抠图。",
+    "笔记导出：支持 PDF、HTML 离线导出及自定义范围和样式。",
+    "界面优化：精简顶部及底部工具栏，统一主题配色。"
   ],
-  "outro": "轻盈运行，专注相伴。\n愿每一秒的努力，都被小鱼温柔记录。",
+  "outro": "愿每一份努力，都在时光里留下温柔的印记。",
   "forceUpdate": false
 }
