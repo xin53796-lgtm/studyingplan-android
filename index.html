@@ -1019,6 +1019,12 @@ document.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&find(e))
 #journalText .jfProfessional{max-width:100%!important;min-width:0!important;overflow:visible!important;box-sizing:border-box}
 #journalText .jfProfessional.jfBlockFormula{text-align:center!important}
 #journalText .jfRendered,#journalText .jfRendered mjx-container,.jfProLine mjx-container{display:inline-block!important;min-width:0!important;max-width:100%!important;margin:0!important;box-sizing:border-box}
-#journalText .jfRendered svg,.jfProLine svg{max-width:100%!important;height:auto!important;vertical-align:middle}
+#journalText .jfRendered svg,.jfProLine svg{max-width:100%!important;height:auto!important;vertical-align:top!important}
+/* Keep scaled SVG in normal flow, without MathJax's unscaled baseline offset. */
+#journalText .jfProfessional{display:inline-block!important;vertical-align:top!important;line-height:0!important;padding:2px;max-width:100%!important}
+#journalText .jfProfessional.jfBlockFormula{display:block!important;margin:8px 0!important;padding:2px 0!important}
+#journalText .jfRendered,#journalText .jfRendered mjx-container,.jfProLine mjx-container{vertical-align:top!important;line-height:0!important;padding:0!important}
+#journalText .jfRendered svg,.jfProLine svg{display:block!important;margin:0 auto!important}
+#journalText .jfProfessional:not(:has(.jfRendered svg)){line-height:1.5!important}
 .jfProLine{min-width:0;max-width:100%;box-sizing:border-box}
 </style></html>
