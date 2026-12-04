@@ -1,4 +1,4 @@
-const CACHE_NAME = "study-planner-pwa-v3.4.9-online";
+const CACHE_NAME = "study-planner-pwa-v3.4.10-online";
 const ASSETS = [
   "./",
   "./index.html",
