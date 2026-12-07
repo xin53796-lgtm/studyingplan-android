@@ -1,10 +1,13 @@
 {
   "name": "study-planner",
-  "version": "3.4.14",
+  "version": "3.4.15",
   "private": true,
   "dependencies": {
     "@capacitor/core": "7.4.3",
-    "@capacitor/android": "7.4.3"
+    "@capacitor/android": "7.4.3",
+    "pdfjs-dist": "3.11.174",
+    "jszip": "3.10.1",
+    "docx-preview": "0.3.6"
   },
   "devDependencies": {
     "@capacitor/cli": "7.4.3"
