@@ -15,9 +15,9 @@ for f in (p/'res').glob('mipmap-anydpi*/ic_launcher*.xml'): f.unlink()
 f=Path('android/app/build.gradle')
 s=f.read_text()
 import re
-s,n=re.subn(r'versionCode\s+\d+', 'versionCode 79', s, count=1)
+s,n=re.subn(r'versionCode\s+\d+', 'versionCode 81', s, count=1)
 assert n == 1, 'versionCode not found'
-s,n=re.subn(r'versionName\s+["\'][^"\']+["\']', 'versionName "3.4.22"', s, count=1)
+s,n=re.subn(r'versionName\s+["\'][^"\']+["\']', 'versionName "3.4.24"', s, count=1)
 assert n == 1, 'versionName not found'
 f.write_text(s)
 
@@ -75,7 +75,7 @@ pattern=r'super\.onCreate\s*\(\s*[^)]*\)\s*;'
 source,n=re.subn(pattern,lambda m:'registerPlugin(FishDocuments.class);\n        '+m.group(0),source,count=1)
 assert n==1,'MainActivity onCreate not found; cannot register document plugin'
 
-# Route Android back through the web navigation stack; Android handles IME first.
+# Route Android back through the web page hierarchy; Android handles IME first.
 back_method = """
     @Override public void onBackPressed() {
         if (getBridge() == null || getBridge().getWebView() == null) { super.onBackPressed(); return; }
